@@ -5,7 +5,7 @@ AR矢口くんとは、ARを用いて矢口くんを出現させる、理工展�
 <br>
 <br>
 # どうやって作る？
-[Blender](https://www.blender.org/)という3D加工ソフトでモデルとアニメーションを作成し、[Xcode](https://apps.apple.com/jp/app/xcode/id497799835?mt=12)というiOSアプリ開発ツールでモデルをAR表示させるアプリを作成しています。
+[Blender](https://www.blender.org/)という3D加工ソフトでモデルとアニメーションを作成し、[Xcode](https://apps.apple.com/jp/app/xcode/id497799835?mt=12)というiOSアプリ開発ツールでモデルをAR表示させるアプリを作成します。
 <br>
 <br>
 # ファイルの解説
