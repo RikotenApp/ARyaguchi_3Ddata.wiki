@@ -12,6 +12,6 @@
 
 * [用意するもの](https://github.com/Rikoten/ARyaguchi_3Ddata/wiki/用意するもの)
 * [アニメーション作成](https://github.com/Rikoten/ARyaguchi_3Ddata/wiki/アニメーション作成)
-* [アニメーションの出力](https://github.com/Rikoten/ARyaguchi_3Ddata/wiki/アニメーションの出力)
+* [アニメーションの出力](https://github.com/Rikoten/ARyaguchi_3Ddata/wiki/アニメーション出力)
 * [ARアプリへの実装](https://github.com/Rikoten/ARyaguchi_3Ddata/wiki/ARアプリへの実装)
 
