@@ -8,7 +8,7 @@
 * 便利なショートカットキー
 * うまくいかないときの対処法
 
-### AR矢口くんを作る！
+### 矢口くんを作る！
 
 * [用意するもの](https://github.com/Rikoten/ARyaguchi_3Ddata/wiki/用意するもの)
 * [アニメーション作成](https://github.com/Rikoten/ARyaguchi_3Ddata/wiki/アニメーション作成)
