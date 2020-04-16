@@ -26,7 +26,7 @@
 <br>
 
 
-## モディファイアー
+## モディファイアーやメッシュ加工
 
 * [blender 2.8 入門：モディファイアーの一覧](https://czpanel.com/lecture/blender/basic/modifier-list/)
 
@@ -35,3 +35,6 @@
 * [Blender Note - ほろほろりなゲーム置き場](https://horohorori.com/blender-note-index/)
 
   Blenderについてかなりしっかり解説しているサイト。モディファイアーにガッツリ向き合いたい時にみよう。
+
+* Blender でハードサーフェスモデリング](https://dskjal.com/blender/hardsurface-modeling.html)
+  様々な加工テクニックが並んでいる。加工で悩んだときに見よう。
