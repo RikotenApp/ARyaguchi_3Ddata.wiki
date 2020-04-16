@@ -7,7 +7,6 @@
 <img width="937" alt="11" src="https://user-images.githubusercontent.com/51015143/79456128-ece99680-8028-11ea-8823-b7df1d9d1665.png">
 <br> 
 <br> 
-<br> 
 
 # Xcodeにデータを取り込む
 
