@@ -1,14 +1,14 @@
-# AR矢口くんとは？
+## AR矢口くんとは？
 AR矢口くんとは、ARを用いて矢口くんを出現させる、理工展アプリに実装されている機能です。
 
 このwikiでは、矢口くんの新しい動きを作る方法や、出力方法、アプリに導入し実際にARとして表示させる方法を解説していきます。
 <br>
 <br>
-# どうやって作る？
+## どうやって作る？
 [Blender](https://www.blender.org/)という3D加工ソフトでモデルとアニメーションを作成し、[Xcode](https://apps.apple.com/jp/app/xcode/id497799835?mt=12)というiOSアプリ開発ツールでモデルをAR表示させるアプリを作成します。
 <br>
 <br>
-# ファイルの解説
+## ファイルの解説
 * #### [ARyaguchi_MakingKit](https://github.com/Rikoten/ARyaguchi_3Ddata/tree/master/ARyaguchi_MakingKit)  :  AR矢口くん作成スターターキット
   * パーツごとに分かれた3Dデータ
   * ボーンを適用した3Dデータ
@@ -22,7 +22,7 @@ AR矢口くんとは、ARを用いて矢口くんを出現させる、理工展�
   * Xcodeで作成されたARお試し用iOSアプリ
 <br>
 
-# 環境
+## 環境
 Xcode Version 11.4 (11E146)
 
 Blender 2.81
