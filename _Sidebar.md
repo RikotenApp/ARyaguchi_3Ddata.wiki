@@ -1,4 +1,4 @@
-# [Home](https://github.com/Rikoten/ARyaguchi_3Ddata/wiki)
+## [Home](https://github.com/Rikoten/ARyaguchi_3Ddata/wiki)
 
 ### 基本知識
 
