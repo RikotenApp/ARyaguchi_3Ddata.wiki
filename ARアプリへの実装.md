@@ -1,4 +1,4 @@
-# アニメーションの名前をチェックする
+## アニメーションの名前をチェックする
 
 まずは作成したアニメーションの名前を知る必要があるので、作成したdaeファイルをテキストエディタで開いてください。下図の矢印が指しているところがアニメーションの名前となります。
 
@@ -7,7 +7,7 @@
 <img width="937" alt="11" src="https://user-images.githubusercontent.com/51015143/79456128-ece99680-8028-11ea-8823-b7df1d9d1665.png">
 <br> 
 
-# Xcodeにデータを取り込む
+## Xcodeにデータを取り込む
 
 gitに用意されている[ARyaguchi_XcodeProject](https://github.com/Rikoten/ARyaguchi_3Ddata/tree/master/ARyaguchi_XcodeProject)を用意し、ARkittest.xcodeprojを開いてください。
 
@@ -31,7 +31,7 @@ var animationName: String  = "unnamed_animation__1"
 <br> 
 <br> 
 
-# ビルド
+## ビルド
 
 コードも完成したので、これでビルドしてみましょう。ARを使うので実機でビルドしてください。
 
