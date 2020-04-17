@@ -2,11 +2,11 @@
 
 ### 基本知識
 
-* Xcodeをやったことがない人へ
+* [Xcodeをやったことがない人へ](https://github.com/Rikoten/ARyaguchi_3Ddata/wiki/Xcodeをやったことがない人へ)
 
-* Blenderの学び方
-* 便利なショートカットキー
-* うまくいかないときの対処法
+* [Blenderの学び方](https://github.com/Rikoten/ARyaguchi_3Ddata/wiki/Blenderの学び方)
+* [便利なショートカットキー](https://github.com/Rikoten/ARyaguchi_3Ddata/wiki/便利なショートカットキー)
+* [うまくいかないときの対処法](https://github.com/Rikoten/ARyaguchi_3Ddata/wiki/うまくいかないときの対処法)
 
 ### 矢口くんを作る！
 
